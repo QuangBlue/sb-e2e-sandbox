@@ -1,0 +1,1 @@
+{"name":"sb-e2e-sandbox","version":"1.0.0","scripts":{"test":"sh test.sh","lint":"sh lint.sh"}}
