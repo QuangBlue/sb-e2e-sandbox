@@ -1,0 +1,1 @@
+BUG fixture: closed with a failed check
